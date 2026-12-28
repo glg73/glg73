@@ -1,16 +1,21 @@
-## Hi there 👋
+# Gianluigi Antonelli
 
-<!--
-**glg73/glg73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Creative Software Designer | Audio & Video Tools**
 
-Here are some ideas to get you started:
+I design free, open-source tools for sound designers, composers and filmmakers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Visit my website and download the tools](https://gianluigiantonelli.eu)
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [CineWind](https://gianluigiantonelli.eu/cinewind.html) · [Source](https://github.com/glg73/CineWind) | Spatial wind sound design instrument with multichannel output. |
+| [PianoPulse](https://gianluigiantonelli.eu/pianopulse.html) · [Source](https://github.com/glg73/PianoPulse) | Physical-modeling piano instrument with custom audio impulses. |
+| [SynCut](https://gianluigiantonelli.eu/syncut.html) · [Source](https://github.com/glg73/SynCut) | Adobe Premiere Pro extension for syncing edit points across video tracks. |
+
+## Get involved
+
+Try the tools, share your feedback in the project Discussions, or contribute fixes and ideas.
+
+[Support the projects](https://gianluigiantonelli.eu/buy-me-a-cappuccino)
